@@ -213,7 +213,7 @@ var _escData = map[string]*_escFile{
 		name:    "ipfs",
 		local:   "pack/linux/ipfs",
 		size:    59236696,
-		modtime: 1604625037,
+		modtime: 1613681977,
 		compressed: `
 H4sIAAAAAAAC/4z8D3Bc13UmiH/n9O3GfY1H6L5mk36kaee+RoNqwpTUpCgZ8viX3G424AYMyU2KVihH
 mTRpyKEdJab/pWT/suPTjSbchOH4EYa1lOOZNGkqoRVvQimeKcebrW3QtIPYyizjclLabLaW8saznlR2
