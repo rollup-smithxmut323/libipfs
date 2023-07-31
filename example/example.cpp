@@ -17,6 +17,12 @@ int main() {
     std::cout << "Downloading file from IPFS" << std::endl;
     std::cout << IpfsGet((char*)"QmXL7PCYH8VtMxkVTPBXxpnpF893QrLHC5H5AKv2FaAExU", (char*)"./test-download.jpg") << std::endl;
 
+    std::cout << "Pinning file to IPFS" << std::endl;
+    std::cout << IpfsPin((char*)"QmXL7PCYH8VtMxkVTPBXxpnpF893QrLHC5H5AKv2FaAExU") << std::endl;
+
+    std::cout << "Locally Pinned Hashes" << std::endl;
+    std::cout << IpfsGetPinnedHashes() << std::endl;
+
     std::cout << "Resolving /ipns/ipfs.io to IPFS hash" << std::endl;
     std::cout << ResolveIPNSName((char*)"/ipns/ipfs.io") << std::endl;
 
